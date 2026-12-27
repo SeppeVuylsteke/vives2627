@@ -18,6 +18,7 @@ Deze samenvatting volgt de volgorde van het leerstofoverzicht. Geen examenstof, 
 4. [Realisatiefase (hoofdstuk 6)](#hoofdstuk-6-realisatiefase)
 5. [Voorbeeldexamen: casus Hotelreservatie](#voorbeeldexamen-casus-hotelreservatie)
 6. [Zelftest](#zelftest)
+7. [Antwoorden zelftest](#antwoorden-zelftest)
 
 ---
 
@@ -1049,7 +1050,7 @@ Modelantwoord:
 
 # Zelftest
 
-Beantwoord deze vragen zonder te kijken. Vragen met 🎯 stonden op het voorbeeldexamen.
+Beantwoord deze vragen zonder te kijken. De antwoorden staan in het [volgende deel](#antwoorden-zelftest). Vragen met 🎯 stonden op het voorbeeldexamen.
 
 **Hoofdstuk 1**
 
@@ -1093,3 +1094,223 @@ Beantwoord deze vragen zonder te kijken. Vragen met 🎯 stonden op het voorbeel
 29. 🎯 Wat is de verantwoordelijkheid van de product owner? En van de andere twee rollen?
 30. Wat is het verschil tussen een sprint review en een sprint retrospective?
 31. Hoe zie je op een burn-down chart dat een sprint achterstand heeft?
+
+---
+
+# Antwoorden zelftest
+
+De antwoorden zijn kort gehouden, zoals op het voorbeeldexamen.
+
+## Antwoorden hoofdstuk 1
+
+**1. 🎯 Brugfunctie van de analist**
+
+Tussen de ontwikkelaars en de gebruikers/opdrachtgever. Die partijen kunnen niet goed met elkaar communiceren, omdat ze elkaars kennisdomein niet kennen en elk een eigen jargon gebruiken. De analist vertaalt de behoeften naar exacte technische specificaties.
+
+**2. Analyse en ontwerp**
+
+Analyse beschrijft **wat** er ontwikkeld moet worden (domeinanalyse en vereistenanalyse). Ontwerp beschrijft **hoe** de oplossing er zal uitzien, op basis van de analyse.
+
+**3. Teksten en modellen**
+
+- Nadelen van teksten: niet overzichtelijk, vaak dubbelzinnig, vaak onvolledig.
+- Voordelen van modellen (drie volstaan): visueel en overzichtelijk, ondubbelzinnig, verbergen irrelevante details, goed communicatiemiddel, ontwerpfouten worden sneller ontdekt.
+
+**4. Waarom analyse belangrijker is geworden**
+
+1. De klant stuurt de ontwikkeling, niet meer de technologie.
+2. Software is complexer geworden.
+3. De kosten van software zijn groter geworden.
+
+**5. Mijlpaaldocument**
+
+Een rapport na elke fase met de resultaten van die fase en een vooruitblik op de volgende. Het management volgt er de voortgang mee op en beslist of het project doorgaat, bijgestuurd wordt of geannuleerd wordt.
+
+**6. Watervalmodel**
+
+Tekening: zie 1.4.
+- **Vooronderzoek**: nagaan of het project haalbaar is.
+- **Analyse**: beschrijven wat er ontwikkeld moet worden.
+- **Ontwerp**: beschrijven hoe het ontwikkeld moet worden.
+- **Realisatie**: programmeren en de modules testen.
+- **Integratie**: componenten samenvoegen, systeem en acceptatie testen, in gebruik nemen bij de klant.
+- **Onderhoud**: het systeem aanpassen zodat het bruikbaar blijft.
+
+**7. Scrumstijl of watervalstijl**
+
+- **Scrumstijl**: als er veel vertrouwen is tussen opdrachtgever en ontwikkelaars. Duur, kost en resultaat liggen vooraf niet vast.
+- **Watervalstijl**: als de opdrachtgever duidelijke afspraken vooraf wil over inhoud, duur en kost.
+
+## Antwoorden hoofdstuk 3
+
+**8. Doel van het vooronderzoek**
+
+Een globaal inzicht krijgen in de wensen van de klant, en zicht krijgen op de haalbaarheid van het project. Daarna beslist het management: zelf realiseren, uitbesteden, of uitstellen/afgelasten.
+
+**9. 🎯 Stakeholders**
+
+- **Wat**: personen of organisaties die een project kunnen beïnvloeden of er invloed van kunnen ondervinden, al dan niet bewust.
+- **Voorbeelden**: de opdrachtgever, de gebruikers, de ontwikkelaars, externe financiers.
+- **Waarom een lijst**: voor het slagen van het project is het belangrijk vooraf na te gaan welke partijen het kunnen beïnvloeden.
+
+**10. Stappen van een workflowanalyse**
+
+1. De huidige toestand (IST) in kaart brengen.
+2. De problemen identificeren.
+3. Nagaan of organisatorische wijzigingen ze kunnen oplossen.
+4. Vaststellen wat automatisering kan oplossen, en zo het probleemgebied afbakenen.
+
+**11. Selectiecriteria** (twee per groep volstaan)
+
+- **Gebruiker**: betrouwbaarheid, gebruiksgemak.
+- **IT-afdeling**: onderhoudbaarheid, nodige wijzigingen aan de infrastructuur.
+- **Topmanagement**: kost en terugbetalingsperiode, ondersteuning van de bedrijfsdoelstellingen.
+
+**12. Risicobeheersingsstrategieën**
+
+- **Afwenden**: alleen technologie gebruiken waar je al ervaring mee hebt.
+- **Overdragen**: het werk uitbesteden aan een consultant, of een verzekering nemen.
+- **Beperken**: de ontwikkelaars een opleiding laten volgen.
+- **Aanvaarden**: passief (niets doen en hopen) of actief (een noodplan klaar hebben).
+
+**13. SQA**
+
+*Software Quality Assurance*: kwaliteitscontrole door een onafhankelijk team dat zelf niet meeontwikkelt. Technieken voor het vooronderzoek: walkthroughs, inspecties en rapid prototyping.
+
+**14. Interviews vergelijken**
+
+| | Gestructureerd | Ongestructureerd |
+|---|---|---|
+| Vorm | Vooraf opgestelde, gesloten vragen | Informeel gesprek vanuit enkele basisvragen |
+| Voordeel | Snel basisgegevens verzamelen | Meer en nuttigere informatie, ook ergernissen |
+| Nadeel | Vaak minder nuttige informatie | 💡 Tijdrovend en moeilijker te verwerken |
+
+**15. Activiteitendiagram: boek terugbrengen** (💡 eigen uitwerking van oefening 3.9.3.1)
+
+```text
+                  ●
+                  ▼
+          ( Boek invoeren )
+                  ▼
+      ( Teruggave registreren )
+                  ▼
+     ( Inleverdatum controleren )
+                  ▼
+                  ◇ ──[op tijd]──► ◉
+                  │
+             [te laat]
+                  ▼
+      ( Boete berekenen en melden )
+                  ▼
+         ( Betaling vragen )
+                  ▼
+                  ◇ ──[klant weigert]──► ( Niet-betaling aanduiden )
+                  │                                  ▼
+          [klant betaalt]             ( Doorverwijzen naar bibliothecaris )
+                  ▼                                  ▼
+       ( Betaling registreren )                      ◉
+                  ▼
+     ( Ontvangstbewijs afdrukken )
+                  ▼
+                  ◉
+```
+
+Meerdere stopmarkeringen zijn toegelaten. Er is geen fork nodig, want er gebeurt niets parallel.
+
+## Antwoorden hoofdstuk 4
+
+**16. 🎯 Conceptueel lagenmodel**
+
+Tekening: zie 4.1.
+- **Workflowlaag**: de activiteiten die plaatsvinden in de omgeving van het systeem.
+- **Functielaag**: de functionaliteiten die het systeem aanbiedt om de workflow te ondersteunen.
+- **Eventlaag**: de wijzigingen aan de domeinobjecten.
+- **Domeinlaag**: de objecten uit de omgeving van het systeem en hun onderlinge samenhang.
+
+**17. Model per laag**
+
+- **Workflowlaag**: activiteitendiagram.
+- **Functielaag**: use-casesdiagram met beschrijvingen.
+- **Eventlaag**: Object Event Table, met pre- en postcondities.
+- **Domeinlaag**: klassendiagram (domeinmodel) met klasseninvarianten.
+
+**18. Bestaansafhankelijkheid**
+
+P is bestaansafhankelijk van Q als elk object van P zijn hele leven verbonden is met precies één en altijd hetzelfde object van Q. Is een associatie geen bestaansafhankelijkheid, dan voeg je een tussenklasse toe: bij een veel-op-veel-associatie, of als het verbonden object in de loop van de tijd kan veranderen.
+
+**19. Kotstudent en Pendelstudent**
+
+Een object kan niet van klasse veranderen, maar een pendelstudent kan wel op kot gaan en blijft dan dezelfde student. Je zou de student moeten verwijderen en opnieuw aanmaken, en dat klopt niet met de werkelijkheid.
+
+**20. Aggregatie en compositie**
+
+Beide zijn een relatie tussen een geheel en zijn onderdelen. Bij compositie is het geheel eigenaar van de delen: verdwijnt het geheel, dan verdwijnen de delen mee. Symbool: open ruit bij aggregatie, gevulde ruit bij compositie, telkens aan de kant van het geheel.
+
+**21. Waarom vereistenanalyse moeilijk is** (vier volstaan)
+
+- Betrokkenen weten niet precies wat ze willen.
+- Ze beseffen de kosten niet en hebben onrealistische verwachtingen.
+- Ze gebruiken eigen termen en veronderstellen impliciete kennis.
+- Verschillende betrokkenen hebben tegenstrijdige eisen.
+- Er kan een verborgen agenda meespelen.
+- Vereisten veranderen tijdens het project.
+
+**22. 🎯 Prioriteiten**
+
+Meestal zijn er meer functionele eisen dan het budget toelaat. Met prioriteiten selecteer je welke eisen eerst gerealiseerd worden. Als de eisen wijzigen tijdens de ontwikkeling, helpen prioriteiten om de scope van het project te herdefiniëren.
+
+**23. MoSCoW**
+
+- **Must have**: fundamenteel, zonder deze eis is het systeem nutteloos.
+- **Should have**: verhoogt de waarde aanzienlijk, maar het systeem is bruikbaar zonder.
+- **Could have**: beperkte waarde, kan zonder problemen weggelaten worden.
+- **Want to have but will not have this time round**: waardevol, maar kan wachten.
+
+Komt er een nieuwe must have bij, dan schuift een andere must have door naar een lagere categorie. Zo blijft de scope beperkt.
+
+## Antwoorden hoofdstuk 6
+
+**24. V-model**
+
+Tekening: zie 6.2.
+- **Analyse**: acceptatietest.
+- **Architectuurontwerp**: systeemtest.
+- **Detailontwerp**: integratietesten.
+- **Moduleontwerp**: unit- en moduletesten.
+
+**25. 🎯 Iteratieve aanpak**
+
+- **Voordelen** (twee volstaan): de klant ziet telkens een werkende versie, zodat specificatiefouten vroeg ontdekt en verbeterd worden; nieuwe vereisten komen gemakkelijker aan het licht; het werkt motiverender voor het team.
+- **Gevaren**: te snel beginnen coderen zonder grondige analyse en ontwerp; iteraties die uit de hand lopen door steeds nieuwe eisen.
+
+**26. Stappen van één iteratie**
+
+Feature of use-case selecteren, analyseren, detailontwerp maken, coderen en testen, integreren en opnieuw testen, laten evalueren door de klant.
+
+**27. Feature-driven en use-case driven**
+
+Feature-driven werkt in heel kleine stapjes, met features uit een lijst. Use-case driven werkt met grotere gehelen die meer in de diepte gaan. Dat is erg gebruikersgericht, omdat de gebruiker na de iteratie een nieuwe taak kan uitvoeren.
+
+**28. Agile Manifesto**
+
+Een tekst uit 2001 van 17 softwareontwikkelaars met de essentie van Agile:
+- mensen en interactie boven processen en gereedschappen;
+- werkende software boven uitgebreide documentatie;
+- samenwerking met de klant boven contractonderhandelingen;
+- reageren op verandering boven vasthouden aan een plan.
+
+Agile is aangewezen als de opdrachtgever nog niet exact weet wat hij wil, er snel een eerste resultaat nodig is, de vereisten zullen wijzigen, of het team snel kennis wil delen.
+
+**29. 🎯 Rollen in een scrumteam**
+
+- **Product owner**: vertegenwoordigt de opdrachtgever, houdt de backlog up-to-date en geeft de squad feedback over het product.
+- **Squad**: de ontwikkelaars, die het programmeerwerk uitvoeren.
+- **Scrum master**: ziet erop toe dat het team volgens de scrummethode werkt.
+
+**30. Sprint review en sprint retrospective**
+
+In de **review** toont de squad het resultaat en krijgt ze feedback, ook van vertegenwoordigers van de opdrachtgever. In de **retrospective** evalueert alleen het scrumteam zijn eigen werkmethode. De review gaat dus over het product, de retrospective over de manier van werken.
+
+**31. Achterstand op een burn-down chart**
+
+De volle lijn (werkelijk resterend werk) ligt **boven** de diagonale streeplijn (ideaal verloop). Er is dan meer werk over dan gepland.
